@@ -2,6 +2,7 @@
 * Theme Name: Navigation North
 * Template: twentytwentyfour
 * Text Domain: navnorth
+* Version: 0.0.1
 **/
 
 /** NN Footer styling **/
@@ -150,6 +151,162 @@ header .header-navigation ul.wp-block-navigation li.current-menu-item {
 .wp-block-navigation__responsive-container-open:not(.always-shown) {
   display: none;
 }
+
+/** Ninja Form Styling **/
+.nf-form-layout {
+  nf-field {
+     &:has(.g-recaptcha) {
+      height: 0;
+      display: block;
+      .recaptcha-container {
+        margin-bottom: 0;
+        .nf-field {
+          .nf-field-element {
+            height: 0;
+            min-height: 0;
+            border: none;
+          }
+        }
+      }
+    }
+  }
+  .nf-field-label {
+    label {
+      margin: 0;
+      font-size: 16px;
+      margin-bottom: 1em;
+      line-height: 1.5em;
+      font-family: Inter, sans-serif;
+      font-weight: 400;
+      color: #323940;
+    }
+  }
+  .nf-field-element {
+    font-size: 19px;
+    line-height: 1.4375em;
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.87);
+    box-sizing: border-box;
+    cursor: text;
+    display: inline-flex;
+    -webkit-box-align: center;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    border-radius: 4px;
+    margin: 0px;
+    input, select {
+      font: inherit;
+      letter-spacing: inherit;
+      color: currentColor;
+      padding: 4px 0 5px;
+      border: 0;
+      border-radius: 4px;
+      box-sizing: content-box;
+      background: none;
+      height: 1.4375em;
+      margin: 0;
+      -webkit-tap-highlight-color: transparent;
+      display: block;
+      min-width: 0;
+      width: 100%;
+      outline: 0;
+      border-color: rgba(0, 0, 0, 0.87);
+      border-width: 0.5px;
+      border-style: solid;
+      padding: 16.5px 14px;
+    }
+    textarea {
+      font: inherit;
+      letter-spacing: inherit;
+      color: currentColor;
+      padding: 0;
+      border: 0;
+      outline: 0;
+      box-sizing: content-box;
+      background: none;
+      min-height: 108px;
+      margin: 0;
+      -webkit-tap-highlight-color: transparent;
+      display: block;
+      min-width: 0;
+      width: 100%;
+      -webkit-animation-name: mui-auto-fill-cancel;
+      animation-name: mui-auto-fill-cancel;
+      -webkit-animation-duration: 10ms;
+      animation-duration: 10ms;
+      resize: none;
+      border-radius: 4px;
+      border-color: rgba(0, 0, 0, 0.87);
+      border-width: 0.5px;
+      border-style: solid;
+      padding: 16.5px 14px;
+    }
+    input[type="submit"] {
+      display: inline-flex;
+      -webkit-box-align: center;
+      align-items: center;
+      -webkit-box-pack: center;
+      justify-content: center;
+      position: relative;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      cursor: pointer;
+      user-select: none;
+      vertical-align: middle;
+      appearance: none;
+      font-family: Inter, sans-serif;
+      text-transform: uppercase;
+      min-width: 64px;
+      font-weight: 700;
+      font-size: 16px;
+      padding-top: 14px;
+      padding-bottom: 14px;
+      padding-right: 28px;
+      padding-left: 28px;
+      line-height: 130%;
+      color: rgb(255, 255, 255);
+      background-color: rgb(30, 161, 194);
+      outline: 0px;
+      border-width: 0px;
+      border-style: none;
+      border-color: currentcolor;
+      border-image: none;
+      margin: 0px;
+      text-decoration: none;
+      transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), border-color 250ms cubic-bezier(0.4, 0, 0.2, 1), color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+      border-radius: 100px;
+      height: auto;
+      width: auto;
+    }
+  }
+  .nf-after-field {
+    .nf-error {
+      font-family: Inter, sans-serif;
+      font-weight: 400;
+      font-size: 0.75rem;
+      line-height: 1.66;
+      text-align: left;
+      margin: 3px 14px 0px;
+      color: rgb(211, 47, 47);
+    }  
+  }
+  .nf-after-form-content{
+    nf-errors {
+      .nf-error-msg {
+        font-family: Inter, sans-serif;
+        font-weight: 400;
+        font-size: 0.85rem;
+        line-height: 1.66;
+        text-align: left;
+        margin: 3px 14px 0px;
+        color: rgb(211, 47, 47);
+      }
+    }
+  }
+}
+/** End of Ninja Form Styling **/
 
 @media screen and (max-width: 1199px) {
 
