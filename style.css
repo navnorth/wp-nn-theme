@@ -188,15 +188,6 @@ header .header-navigation ul.wp-block-navigation li.current-menu-item {
           visibility: hidden;
         }
       }
-      .nf-error {
-        &:not(:has(.nf-error-required-error)){
-          &:before {
-            content: " ";
-            display: block;
-            height: 20px;
-          }
-        }
-      }
     }
     &:not(&:has(.firstname-wrap, .lastname-wrap)) {
       grid-column: 1 / -1;
