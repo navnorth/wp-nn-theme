@@ -27,7 +27,7 @@ jobs:
           composer global require squizlabs/php_codesniffer
           composer global require phpcsstandards/phpcsutils
           composer global require phpcsstandards/phpcsextra
-          composer global require wp-coding-standards/wpcs
+          composer global require wp-coding-standards/wpcs:*
 
       - name: Set PHPCS WordPress Configuration
         run: |
