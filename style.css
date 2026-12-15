@@ -319,7 +319,7 @@ header .header-navigation ul.wp-block-navigation li.current-menu-item {
       border-radius: 100px;
       height: auto;
       width: auto;
-      background-image: url(data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2.01 21 23 12 2.01 3 2 10l15 2-15 2z' fill='white'/%3E%3C/svg%3E);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2.01 21 23 12 2.01 3 2 10l15 2-15 2z' fill='white'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
       background-position: right 22px center;
       background-size: 20px;
