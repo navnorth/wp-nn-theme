@@ -20,8 +20,10 @@
         return;
       }
 
-      const fieldName = label.textContent.trim().replace(/\s*\*\s*$/, "");
-
+      let fieldName = label.textContent.trim().replace(/\s*\*\s*$/, "");
+      if (fieldName === "Full Name") {
+        fieldName = "First Name";
+      }
       const message = fieldName + " is required.";
 
       if (error.textContent.trim() !== message) {
