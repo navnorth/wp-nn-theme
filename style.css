@@ -169,6 +169,18 @@ header .header-navigation ul.wp-block-navigation li.current-menu-item {
         }
       }
     }
+    &:has(.firstname-wrap, .lastname-wrap) {
+      display: inline-block;
+      width: 49%;
+      &:first-child {
+        margin-right: 10px;
+      }
+      .lastname-wrap {
+        .nf-field-label {
+          visibility: hidden;
+        }
+      }
+    }
   }
   .nf-field-label {
     label {
