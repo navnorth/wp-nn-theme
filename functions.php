@@ -69,13 +69,13 @@ add_action( 'enqueue_block_editor_assets', 'nn_remove_button_outline_style', 20 
  * Script to update Ninja Form validator to display validation message according to field name.
  */
 function nn_ninja_forms_override_script() {
-    $script_path = get_stylesheet_directory() . '/assets/js/ninja-form-overrides.js';
+	$script_path = get_stylesheet_directory() . '/assets/js/ninja-form-overrides.js';
 
-    if ( ! file_exists( $script_path ) ) {
-        return;
-    }
+	if ( ! file_exists( $script_path ) ) {
+		return;
+	}
 
-    wp_enqueue_script(
+	wp_enqueue_script(
 		'nn-ninja-form-js',
 		get_stylesheet_directory_uri() . '/assets/js/ninja-form-overrides.js',
 		array(),
