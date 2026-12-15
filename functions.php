@@ -66,6 +66,26 @@ function nn_remove_button_outline_style() {
 add_action( 'enqueue_block_editor_assets', 'nn_remove_button_outline_style', 20 );
 
 /**
+ * Script to update Ninja Form validator to display validation message according to field name.
+ */
+function nn_ninja_forms_override_script() {
+    $script_path = get_stylesheet_directory() . '/assets/js/ninja-form-overrides.js';
+
+    if ( ! file_exists( $script_path ) ) {
+        return;
+    }
+
+    wp_enqueue_script(
+		'nn-ninja-form-js',
+		get_stylesheet_directory_uri() . '/assets/js/ninja-form-overrides.js',
+		array(),
+		filemtime( $script_path ),
+		true
+	);
+}
+add_action( 'wp_enqueue_scripts', 'nn_ninja_forms_override_script', 10, 0 );
+
+/**
  * Allow SVG and WEBP format in media uploader
  *
  * @param array  $data values for the extension, mime type, and corrected filename.
